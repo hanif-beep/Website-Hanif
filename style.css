@@ -8,7 +8,7 @@
   scroll-behavior: smooth;
 }
 .header {
-  position: relative;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
@@ -54,6 +54,7 @@ span {
 }
 
 .home {
+  margin-top: 20px;
   width: 100%;
   min-height: 100vh;
   background: rgba(0, 0, 0, 0.8);
@@ -194,4 +195,5 @@ footer {
   letter-spacing: 1px;
   font-weight: 400;
   margin: 0px 5px;
+
 }
